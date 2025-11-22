@@ -1,0 +1,16 @@
+/* Estilos base globales; la mayoría de la apariencia vive en App.css */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: #f5f7fb;
+  background-color: #0c111a;
+}
+
+a {
+  color: inherit;
+}
